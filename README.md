@@ -2,6 +2,8 @@
 
 The initial commit contains only this README.
 
+[Read the project notes on Vercel](https://adityagit-iimm-project-notes.vercel.app)
+
 ## Clone the repository
 
 ```sh
